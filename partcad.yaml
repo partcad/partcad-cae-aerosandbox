@@ -12,7 +12,7 @@ desc: |
   fuselage is not in it.
 
 # It needs the first PartCAD release that asks what flows around an object
-# (`domain: around`), and names it in a `partcad:` once it has a repository of its own.
+# (`domain: around`), and names it in a `partcad:` as soon as there is one.
 
 pythonRequirements:
   - aerosandbox==4.3.0
