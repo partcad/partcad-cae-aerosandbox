@@ -11,8 +11,8 @@ desc: |
   lifts before it stalls, of surfaces that are cut out of the object's solids. A
   fuselage is not in it.
 
-# It needs the first PartCAD release that asks what flows around an object
-# (`domain: around`), and names it in a `partcad:` as soon as there is one.
+# The first PartCAD that asks what flows around an object (`domain: around`).
+partcad: ">=0.10.157"
 
 pythonRequirements:
   - aerosandbox==4.3.0
